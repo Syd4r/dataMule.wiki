@@ -1,3 +1,3 @@
 ## Notes ##
 
-* I think we should add email as a field within User tables of the database.
+* I think email should be a field within the User tables of the database.
